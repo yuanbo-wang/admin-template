@@ -1,0 +1,39 @@
+<template>
+  <n-config-provider
+    :theme-overrides="commonStyle"
+    :locale="zhCN"
+    :date-locale="dateZhCN"
+  >
+    <n-dialog-provider>
+      <n-message-provider>
+        <router-view />
+      </n-message-provider>
+    </n-dialog-provider>
+  </n-config-provider>
+</template>
+
+<script setup lang="ts">
+import { 
+  zhCN, 
+  dateZhCN, 
+  NConfigProvider, 
+  NDialogProvider, 
+  NMessageProvider
+} from "naive-ui";
+import { commonStyle } from '@utils/commonStyle'
+import { useAutofit } from '@hooks/useAutofit'
+
+// 使用 autofit hook
+useAutofit({
+  dh: 1080,
+  dw: 1920,
+  el: "#app",
+  limit: 0.1,
+  ignore: ['div[class*="context-menu"]', 'div[class*=".v-binder-follower-container"]'],
+  resize: true
+});
+</script>
+
+<style lang="less" scoped>
+
+</style>
