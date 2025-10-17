@@ -31,7 +31,10 @@
       "@layout/*": ["src/layout/*"],
       "@router/*": ["src/router/*"],
       "@store/*": ["src/store/*"],
-      "@build/*": ["build/*"]
+      "@build/*": ["build/*"],
+      "@setup/*": ["src/setup/*"],
+      "@api/*": ["src/api/*"],
+
     },
     "types": ["node", "vite/client"]
   },

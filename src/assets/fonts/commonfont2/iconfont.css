@@ -1,0 +1,117 @@
+@font-face {
+  font-family: "iconfont"; /* Project id 5036352 */
+  /* Color fonts */
+  src: 
+       url('iconfont.woff2?t=1759996285519') format('woff2'),
+       url('iconfont.woff?t=1759996285519') format('woff'),
+       url('iconfont.ttf?t=1759996285519') format('truetype');
+}
+
+.iconfont {
+  font-family: "iconfont" !important;
+  font-size: 16px;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-edit-outlined:before {
+  content: "\e6e5";
+}
+
+.icon-Save:before {
+  content: "\e6ee";
+}
+
+.icon-delete-outlined:before {
+  content: "\e6f6";
+}
+
+.icon-a-bianzu19:before {
+  content: "\e707";
+}
+
+.icon-arrowdown-outlined1:before {
+  content: "\e730";
+}
+
+.icon-yuntongbu:before {
+  content: "\e9bf";
+}
+
+.icon-wifi-outlined:before {
+  content: "\e72c";
+}
+
+.icon-upload-outlined:before {
+  content: "\e72b";
+}
+
+.icon-time-circle-filled:before {
+  content: "\e72a";
+}
+
+.icon-stop-filled:before {
+  content: "\e72d";
+}
+
+.icon-solution-outlined:before {
+  content: "\e729";
+}
+
+.icon-shortcut-outlined:before {
+  content: "\e728";
+}
+
+.icon-setting-outlined:before {
+  content: "\e727";
+}
+
+.icon-redo-outlined:before {
+  content: "\e72e";
+}
+
+.icon-radarchart-outlined:before {
+  content: "\e72f";
+}
+
+.icon-control-outlined:before {
+  content: "\e731";
+}
+
+.icon-check-circle-filled:before {
+  content: "\e733";
+}
+
+.icon-camera-outlined:before {
+  content: "\e726";
+}
+
+.icon-cheliang:before {
+  content: "\e71e";
+}
+
+.icon-wenjian:before {
+  content: "\e71f";
+}
+
+.icon-appstore-outlined:before {
+  content: "\e720";
+}
+
+.icon-xinhao:before {
+  content: "\e721";
+}
+
+.icon-arrowdown-outlined:before {
+  content: "\e723";
+}
+
+.icon-calendar-outlined:before {
+  content: "\e724";
+}
+
+.icon-biaoqian:before {
+  content: "\e725";
+}
+

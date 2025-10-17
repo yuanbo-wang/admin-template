@@ -13,27 +13,28 @@
 </template>
 
 <script setup lang="ts">
-import { 
-  zhCN, 
-  dateZhCN, 
-  NConfigProvider, 
-  NDialogProvider, 
+import {
+  zhCN,
+  dateZhCN,
+  NConfigProvider,
+  NDialogProvider,
   NMessageProvider
 } from "naive-ui";
-import { commonStyle } from '@utils/commonStyle'
-import { useAutofit } from '@hooks/useAutofit'
+import { commonStyle } from "@utils/commonStyle";
+import { useAutofit } from "@hooks/useAutofit";
 
 // 使用 autofit hook
-useAutofit({
-  dh: 1080,
-  dw: 1920,
-  el: "#app",
-  limit: 0.1,
-  ignore: ['div[class*="context-menu"]', 'div[class*=".v-binder-follower-container"]'],
-  resize: true
-});
+// useAutofit({
+//   dh: 1080,
+//   dw: 1920,
+//   el: ".layout-main",
+//   limit: 0.1,
+//   ignore: [
+//     'div[class*="context-menu"]',
+//     'div[class*=".v-binder-follower-container"]'
+//   ],
+//   resize: true
+// });
 </script>
 
-<style lang="less" scoped>
-
-</style>
+<style lang="less" scoped></style>

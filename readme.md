@@ -5,6 +5,18 @@ vue3 native-ui axios pinia vue-router tailwindcss echarts
 建议使用vue文件格式开发 如果遇到 大量native-ui内部插槽 使用jsx 更合适  
 建议使用ts开发 代码提示更友好
 
+
+# 文件结构
+
+在 Windows 下可使用如下命令生成当前目录的文件树：
+
+```
+tree /f > tree.txt
+```
+
+- `/f` 参数表示显示所有文件。
+- 结果会输出到 `tree.txt` 文件中。
+
 # 项目外部引入工具函数
 
 lodash-es

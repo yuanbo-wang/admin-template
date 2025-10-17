@@ -6,6 +6,8 @@ dist-ssr
 .eslintcache
 report.html
 vite.config.*.timestamp*
+/dist
+/dist.zip
 
 yarn.lock
 npm-debug.log*

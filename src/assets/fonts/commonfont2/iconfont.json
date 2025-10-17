@@ -1,0 +1,184 @@
+{
+  "id": "5036352",
+  "name": "爬壁机器人wed端",
+  "font_family": "iconfont",
+  "css_prefix_text": "icon-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "44738363",
+      "name": "修改",
+      "font_class": "edit-outlined",
+      "unicode": "e6e5",
+      "unicode_decimal": 59109
+    },
+    {
+      "icon_id": "44960875",
+      "name": "Save",
+      "font_class": "Save",
+      "unicode": "e6ee",
+      "unicode_decimal": 59118
+    },
+    {
+      "icon_id": "45262984",
+      "name": "删除",
+      "font_class": "delete-outlined",
+      "unicode": "e6f6",
+      "unicode_decimal": 59126
+    },
+    {
+      "icon_id": "45381432",
+      "name": "信息",
+      "font_class": "a-bianzu19",
+      "unicode": "e707",
+      "unicode_decimal": 59143
+    },
+    {
+      "icon_id": "45720056",
+      "name": "下载错误",
+      "font_class": "arrowdown-outlined1",
+      "unicode": "e730",
+      "unicode_decimal": 59184
+    },
+    {
+      "icon_id": "12291771",
+      "name": "云同步",
+      "font_class": "yuntongbu",
+      "unicode": "e9bf",
+      "unicode_decimal": 59839
+    },
+    {
+      "icon_id": "45719852",
+      "name": "wifi-outlined",
+      "font_class": "wifi-outlined",
+      "unicode": "e72c",
+      "unicode_decimal": 59180
+    },
+    {
+      "icon_id": "45719851",
+      "name": "导出",
+      "font_class": "upload-outlined",
+      "unicode": "e72b",
+      "unicode_decimal": 59179
+    },
+    {
+      "icon_id": "45719850",
+      "name": "同步中",
+      "font_class": "time-circle-filled",
+      "unicode": "e72a",
+      "unicode_decimal": 59178
+    },
+    {
+      "icon_id": "45719849",
+      "name": "未同步",
+      "font_class": "stop-filled",
+      "unicode": "e72d",
+      "unicode_decimal": 59181
+    },
+    {
+      "icon_id": "45719848",
+      "name": "服务",
+      "font_class": "solution-outlined",
+      "unicode": "e729",
+      "unicode_decimal": 59177
+    },
+    {
+      "icon_id": "45719846",
+      "name": "运维",
+      "font_class": "shortcut-outlined",
+      "unicode": "e728",
+      "unicode_decimal": 59176
+    },
+    {
+      "icon_id": "45719845",
+      "name": "设置",
+      "font_class": "setting-outlined",
+      "unicode": "e727",
+      "unicode_decimal": 59175
+    },
+    {
+      "icon_id": "45719844",
+      "name": "刷新",
+      "font_class": "redo-outlined",
+      "unicode": "e72e",
+      "unicode_decimal": 59182
+    },
+    {
+      "icon_id": "45719843",
+      "name": "雷达",
+      "font_class": "radarchart-outlined",
+      "unicode": "e72f",
+      "unicode_decimal": 59183
+    },
+    {
+      "icon_id": "45719840",
+      "name": "监控",
+      "font_class": "control-outlined",
+      "unicode": "e731",
+      "unicode_decimal": 59185
+    },
+    {
+      "icon_id": "45719835",
+      "name": "已完成",
+      "font_class": "check-circle-filled",
+      "unicode": "e733",
+      "unicode_decimal": 59187
+    },
+    {
+      "icon_id": "45719833",
+      "name": "相机",
+      "font_class": "camera-outlined",
+      "unicode": "e726",
+      "unicode_decimal": 59174
+    },
+    {
+      "icon_id": "45719800",
+      "name": "车辆",
+      "font_class": "cheliang",
+      "unicode": "e71e",
+      "unicode_decimal": 59166
+    },
+    {
+      "icon_id": "45719801",
+      "name": "文件",
+      "font_class": "wenjian",
+      "unicode": "e71f",
+      "unicode_decimal": 59167
+    },
+    {
+      "icon_id": "45719802",
+      "name": "风场管理",
+      "font_class": "appstore-outlined",
+      "unicode": "e720",
+      "unicode_decimal": 59168
+    },
+    {
+      "icon_id": "45719803",
+      "name": "信号",
+      "font_class": "xinhao",
+      "unicode": "e721",
+      "unicode_decimal": 59169
+    },
+    {
+      "icon_id": "45719805",
+      "name": "下载中",
+      "font_class": "arrowdown-outlined",
+      "unicode": "e723",
+      "unicode_decimal": 59171
+    },
+    {
+      "icon_id": "45719806",
+      "name": "作业查询",
+      "font_class": "calendar-outlined",
+      "unicode": "e724",
+      "unicode_decimal": 59172
+    },
+    {
+      "icon_id": "45719824",
+      "name": "标签",
+      "font_class": "biaoqian",
+      "unicode": "e725",
+      "unicode_decimal": 59173
+    }
+  ]
+}

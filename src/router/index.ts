@@ -15,6 +15,22 @@ function getQueryVariable(variable: string): string | null {
   return params.get(variable)
 }
 
+// 
+
+/**
+ * 路由钩子相关代码   可以在这里写  以后需要再加上
+ * 
+ * token校验
+ * 权限校验
+ * 页面title设置
+ * 页面loading效果
+ * 
+ * 
+ * 
+ */
+
+
+
 // router.beforeEach(async (to: RouteLocationNormalized, from: RouteLocationNormalized, next: NavigationGuardNext) => {
 //     document.title = (to.meta.title as string) || 'vue3+ts+vite后台管理模板'
 //     next()
