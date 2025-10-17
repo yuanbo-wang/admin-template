@@ -5,7 +5,12 @@
     :class="{ 'with-sidebar': showSidebar }"
   >
     <div class="header-content">
-      <div class="logo-section" v-if="showLogo">
+      <div
+        class="logo-section"
+        v-if="showLogo"
+        @click="goHome"
+        style="cursor: pointer"
+      >
         <slot name="logo">
           <div class="default-logo">{{ title }}</div>
         </slot>
@@ -35,8 +40,12 @@ const props = defineProps<{
 }>();
 defineEmits(["logout"]);
 
-// 这里根据路由自动生成菜单（示例，实际可根据需要调整）
 const router = useRouter();
+const goHome = () => {
+  router.push("/");
+};
+
+// 这里根据路由自动生成菜单（示例，实际可根据需要调整）
 const menus = computed(() => {
   // 递归生成多级菜单，带 icon
   function mapRoute(route: any) {
@@ -72,6 +81,8 @@ const menus = computed(() => {
     width: 300px;
     display: flex;
     justify-content: center;
+    cursor: pointer;
+
     .default-logo {
       font-size: 18px;
       font-weight: 600;
@@ -120,7 +131,6 @@ const menus = computed(() => {
     .header-content {
       // padding-left: calc(var(--sidebar-width, 240px) + 16px);
       transition: padding-left var(--transition-duration, 0.3s);
-
     }
   }
 }

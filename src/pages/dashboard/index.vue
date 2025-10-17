@@ -3,7 +3,7 @@
 </template>
 <script>
 export const meta = {
-  title: "仪表盘",
+  title: "面板",
   icon: "icon-appstore-outlined",
   auth: true,
   name:'dashboard'
