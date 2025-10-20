@@ -11,15 +11,33 @@ importers:
       '@tailwindcss/vite':
         specifier: ^4.1.12
         version: 4.1.14(vite@5.4.20(@types/node@24.7.2)(less@4.4.2)(lightningcss@1.30.1)(sass@1.93.2)(terser@5.44.0))
+      '@vicons/ionicons4':
+        specifier: ^0.13.0
+        version: 0.13.0
+      '@vicons/material':
+        specifier: ^0.13.0
+        version: 0.13.0
       autofit.js:
         specifier: ^3.2.8
         version: 3.2.8
       axios:
         specifier: ^1.3.4
         version: 1.12.2
+      chimee:
+        specifier: ^0.12.0
+        version: 0.12.0
+      chimee-kernel-hls:
+        specifier: ^1.3.2
+        version: 1.3.2
+      chimee-player:
+        specifier: ^1.4.9
+        version: 1.4.9
       dayjs:
         specifier: ^1.11.18
         version: 1.11.18
+      detect-port:
+        specifier: ^2.1.0
+        version: 2.1.0
       echarts:
         specifier: ^5.4.1
         version: 5.6.0
@@ -38,6 +56,9 @@ importers:
       pinia:
         specifier: ^3.0.1
         version: 3.0.3(typescript@5.2.2)(vue@3.5.22(typescript@5.2.2))
+      pro-naive-ui:
+        specifier: ^3.1.3
+        version: 3.1.3(naive-ui@2.43.1(vue@3.5.22(typescript@5.2.2)))(vue@3.5.22(typescript@5.2.2))
       reset-css:
         specifier: ^5.0.2
         version: 5.0.2
@@ -46,7 +67,7 @@ importers:
         version: 4.1.14
       unplugin-auto-import:
         specifier: ^20.2.0
-        version: 20.2.0
+        version: 20.2.0(@vueuse/core@11.3.0(vue@3.5.22(typescript@5.2.2)))
       vue:
         specifier: ^3.3.4
         version: 3.5.22(typescript@5.2.2)
@@ -96,6 +117,9 @@ importers:
       vite:
         specifier: ^5.4.8
         version: 5.4.20(@types/node@24.7.2)(less@4.4.2)(lightningcss@1.30.1)(sass@1.93.2)(terser@5.44.0)
+      vite-bundle-analyzer:
+        specifier: ^1.2.3
+        version: 1.2.3
 
 packages:
 
@@ -203,6 +227,10 @@ packages:
     engines: {node: '>=6.9.0'}
     peerDependencies:
       '@babel/core': ^7.0.0-0
+
+  '@babel/runtime-corejs2@7.28.4':
+    resolution: {integrity: sha512-chjPHn3p+okNMesTjKU/pnpVT06oiJG1sVDJHTkAwYTCnVdM/2V5LI5xz3Y2y7MNngn8fQ19fpXjV3f9Jqun9w==}
+    engines: {node: '>=6.9.0'}
 
   '@babel/runtime@7.28.4':
     resolution: {integrity: sha512-Q/N6JNWvIvPnLDvjlE1OUBLPQHH6l3CltCEsHIujp45zQUSSh8K+gHnaEX45yAT1nyngnINhvWtzN+Nb9D8RAQ==}
@@ -806,6 +834,12 @@ packages:
   '@types/node@24.7.2':
     resolution: {integrity: sha512-/NbVmcGTP+lj5oa4yiYxxeBjRivKQ5Ns1eSZeB99ExsEQ6rX5XYU1Zy/gGxY/ilqtD4Etx9mKyrPxZRetiahhA==}
 
+  '@types/sortablejs@1.15.8':
+    resolution: {integrity: sha512-b79830lW+RZfwaztgs1aVPgbasJ8e7AXtZYHTELNXZPsERt4ymJdjV4OccDbHQAvHrCcFpbF78jkm0R6h/pZVg==}
+
+  '@types/web-bluetooth@0.0.20':
+    resolution: {integrity: sha512-g9gZnnXVq7gM7v3tJCWV/qw7w+KeOlSHAhgF9RytFyifW6AF61hdT2ucrYhPq9hLs5JIryeupHV3qGk95dH9ow==}
+
   '@uppy/companion-client@2.2.2':
     resolution: {integrity: sha512-5mTp2iq97/mYSisMaBtFRry6PTgZA6SIL7LePteOV5x0/DxKfrZW3DEiQERJmYpHzy7k8johpm2gHnEKto56Og==}
 
@@ -822,6 +856,15 @@ packages:
     resolution: {integrity: sha512-YWOQ6myBVPs+mhNjfdWsQyMRWUlrDLMoaG7nvf/G6Y3GKZf8AyjFDjvvJ49XWQ+DaZOftGkHmF1uh/DBeGivJQ==}
     peerDependencies:
       '@uppy/core': ^2.3.3
+
+  '@vicons/antd@0.13.0':
+    resolution: {integrity: sha512-yrUGoUSz2BbGupk9ghQOahc04n5H3MwUDM9pVPsLh9U1uqB47oRWZvYRiZaT1JKPqgTgSE6BXcVw4i9MOF4M+g==}
+
+  '@vicons/ionicons4@0.13.0':
+    resolution: {integrity: sha512-5WHIl/4R5a4i9GONa+hIQWxg/WczrbsCdqxawHZvdd3drsEr+Q3yzlfS+NNRO4WS3uDW2uWLCwoW+yp5TgcKeQ==}
+
+  '@vicons/material@0.13.0':
+    resolution: {integrity: sha512-lKVxFNprM+CaBkUH3gt6VjIeiMsKQl2zARQMwTCZruQl2vRHzyeZiKeCflWS99CEfv2JzX/6y697smxlzyxcVw==}
 
   '@vitejs/plugin-vue-jsx@4.2.0':
     resolution: {integrity: sha512-DSTrmrdLp+0LDNF77fqrKfx7X0ErRbOcUAgJL/HbSesqQwoUvUQ4uYQqaex+rovqgGcoPqVk+AwUh3v9CuiYIw==}
@@ -893,6 +936,15 @@ packages:
 
   '@vue/shared@3.5.22':
     resolution: {integrity: sha512-F4yc6palwq3TT0u+FYf0Ns4Tfl9GRFURDN2gWG7L1ecIaS/4fCIuFOjMTnCyjsu/OK6vaDKLCrGAa+KvvH+h4w==}
+
+  '@vueuse/core@11.3.0':
+    resolution: {integrity: sha512-7OC4Rl1f9G8IT6rUfi9JrKiXy4bfmHhZ5x2Ceojy0jnd3mHNEvV4JaRygH362ror6/NZ+Nl+n13LPzGiPN8cKA==}
+
+  '@vueuse/metadata@11.3.0':
+    resolution: {integrity: sha512-pwDnDspTqtTo2HwfLw4Rp6yywuuBdYnPYDq+mO38ZYKGebCUQC/nVj/PXSiK9HX5otxLz8Fn7ECPbjiRz2CC3g==}
+
+  '@vueuse/shared@11.3.0':
+    resolution: {integrity: sha512-P8gSSWQeucH5821ek2mn/ciCk+MS/zoRKqdQIM3bHq6p7GXDAJLmnRRKmF5F65sAVJIfzQlwR3aDzwCn10s8hA==}
 
   '@wangeditor/basic-modules@1.1.7':
     resolution: {integrity: sha512-cY9CPkLJaqF05STqfpZKWG4LpxTMeGSIIF1fHvfm/mz+JXatCagjdkbxdikOuKYlxDdeqvOeBmsUBItufDLXZg==}
@@ -1043,6 +1095,10 @@ packages:
     engines: {node: '>=0.4.0'}
     hasBin: true
 
+  address@2.0.3:
+    resolution: {integrity: sha512-XNAb/a6TCqou+TufU8/u11HCu9x1gYvOoxLwtlXgIqmkrYQADVv6ljyW2zwiPhHz9R1gItAWpuDrdJMmrOBFEA==}
+    engines: {node: '>= 16.0.0'}
+
   ajv-formats@2.1.1:
     resolution: {integrity: sha512-Wx0Kx52hxE7C18hkMEggYlEifqWZtYaRgouJor+WMdPnQyEK13vgEWyVNup7SoeeoLMsr4kf5h6dOW11I15MUA==}
     peerDependencies:
@@ -1082,6 +1138,9 @@ packages:
   axios@1.12.2:
     resolution: {integrity: sha512-vMJzPewAlRyOgxV2dU0Cuz2O8zzzx9VYtbJOaBgXFeLc4IV/Eg50n4LowmehOOR61S8ZMpc2K5Sa7g6A4jfkUw==}
 
+  babel-runtime@6.26.0:
+    resolution: {integrity: sha512-ITKNuq2wKlW1fJg9sSW52eepoYgZBggvOAHC0u/CYu/qxQ9EVzThCgR69BnSXLHjy2f7SY5zaQ4yt7H9ZVxY2g==}
+
   baseline-browser-mapping@2.8.16:
     resolution: {integrity: sha512-OMu3BGQ4E7P1ErFsIPpbJh0qvDudM/UuJeHgkAvfWe+0HFJCXh+t/l8L6fVLR55RI/UbKrVLnAXZSVwd9ysWYw==}
     hasBin: true
@@ -1114,6 +1173,58 @@ packages:
 
   caniuse-lite@1.0.30001750:
     resolution: {integrity: sha512-cuom0g5sdX6rw00qOoLNSFCJ9/mYIsuSOA+yzpDw8eopiFqcVwQvZHqov0vmEighRxX++cfC0Vg1G+1Iy/mSpQ==}
+
+  chimee-helper-dom@0.1.8:
+    resolution: {integrity: sha512-V6yVko4Iy7cWZvQ1FmsFMeo4qriz0oYHfgKQqFW6XpykIYS+bxzjJ/9MbXoDUlfqE469KJQf9mq6qvONwn8IxQ==}
+
+  chimee-helper-events@0.1.0:
+    resolution: {integrity: sha512-sdR2f0+QiT032BTcG/BS2IDY9/hxlv8dSenjwAXuiTzEsnTRRT6oC0tKXL3EdlhQgU35hULCBuEHEQetMCtIxw==}
+
+  chimee-helper-log@0.1.3:
+    resolution: {integrity: sha512-CCaQf3IyFOU7k4a50emdBzhn/aJ5TbTNtf7E0VIHRRMP/3zmK+xNkadu9LB9fXM7z/aNmWrjPgeqxbHIN+2XPA==}
+
+  chimee-helper-utils@0.2.1:
+    resolution: {integrity: sha512-8h2ISQMC3qb9SiRdxgPerThwPjMK9hyLYWCININNbj6DYy/bwC7jkMsaWsXh4QIMw1czuWVNt8w28m2SJoNKyg==}
+
+  chimee-helper@0.2.11:
+    resolution: {integrity: sha512-mLA02w9P5wf1qncJGw/GwjHrnGmrAp5OEKeOaNGGR0A9ZZ4sFuBoBO9xXlpAiRcoJXgGdpNrZK28lJ14cn3kfA==}
+
+  chimee-helper@https://codeload.github.com/Chimeejs/chimee-helper/tar.gz/73856ff8754e82c315a796e1b92eccc76780c352:
+    resolution: {tarball: https://codeload.github.com/Chimeejs/chimee-helper/tar.gz/73856ff8754e82c315a796e1b92eccc76780c352}
+    version: 0.2.11
+
+  chimee-kernel-flv@1.4.11:
+    resolution: {integrity: sha512-iOiQqAKPRF1HblUB4nx2EAIW+1E6ULcd8JtCBBQ1e9zlv0mRaTsQT7z9NBA8vD10p1hWR+tr+0/k7P8nVd1DBQ==}
+
+  chimee-kernel-hls@1.3.2:
+    resolution: {integrity: sha512-Johqdbaak4VJWuIP0NPYJTLHniy0sp/p77DDyotSt1o3yudoe5nYxOJt8EjYl2DLX/cvHvBmD+dNQhYk/Xkcqg==}
+
+  chimee-player@1.4.9:
+    resolution: {integrity: sha512-95yvsFrpfN+njeUd2doboABWmmFPvPnTP59x+EMYzOqWPDC7ybSByDkNEMmzO08nUnFbmn3i60N2VZviO5bc9Q==}
+
+  chimee-plugin-center-state@0.0.14:
+    resolution: {integrity: sha512-j8FCnzCtE6NE/hveh11hF/JFaSVKFfcQXCZQaPEhhjS1N+pvOtiJiMw86FA9unHbygM+38I9d68HKQ5Pj1a6CQ==}
+
+  chimee-plugin-contextmenu@0.1.2:
+    resolution: {integrity: sha512-ogx0nhhMw1JR+Hrs62V39YX4JYAVqPoucyFc7gcw+Cn+3QJGR17vd6Y+rOuaEaO8a3algGTlzTqW99c9Qs9M7g==}
+
+  chimee-plugin-controlbar@0.5.0:
+    resolution: {integrity: sha512-Y8lFHNG4xIV5CqQOLh9mQKuJOaj+EiP4K/EXJra5vGDRssmTJELCTwJ7PX5Lu4oZ/gtOET14R90MfuxDkXwIjA==}
+
+  chimee-plugin-log@0.0.4:
+    resolution: {integrity: sha512-GJnj21nSBixBhyYfpqTIqWJRGcmRmHpeHvHIVWJLlKnld7JOU3yE4HX1S5y1A0tW20gy41xS64EnsoDtDROS1A==}
+
+  chimee-plugin-popup@0.0.5:
+    resolution: {integrity: sha512-/wCzwgINxyFgt+TPvyJGiKpp1rnKRXvnxPWaQboa3gxsB4mPyrMvZqZOC4NZuSt29N/duR28nX7lhUv7MuWVLQ==}
+
+  chimee-plugin-popup@0.0.8:
+    resolution: {integrity: sha512-5fBIZGHfgVzlSgF8DlUbZuPdTNtOank6afWpvtxYPA9WJAsSIl4Tx65+kVTNCWvDwZ/02Hn95Fy3uyTzrx2rHw==}
+
+  chimee@0.11.0:
+    resolution: {integrity: sha512-QITnKapshtfuGV+x7OmO+tTxn81nyoyTtPd1q2+BbwqLjYzZfhVDGEYRmchInACXtI7DTwfaE6uuPhlSYMXsAQ==}
+
+  chimee@0.12.0:
+    resolution: {integrity: sha512-d21BMGOUxj6RyVDp2U+vz1/46PPhwoyeSzL40Jc2vq/5BxBFf5lge/kvq2+bFWlVNZXrVb74x2Po1k8OPQisvw==}
 
   chokidar@3.6.0:
     resolution: {integrity: sha512-7VT13fmjotKpGipCW9JEQAusEPE+Ei8nl6/g4FBAmIm0GOOLMua9NDDo/DWp0ZAxCr3cPq5ZpBqmPAQgDda2Pw==}
@@ -1156,6 +1267,10 @@ packages:
   copy-anything@3.0.5:
     resolution: {integrity: sha512-yCEafptTtb4bk7GLEQoM8KVJpxAfdBJYaXyzQEgQQQgYrZiDp8SJmGKlYza6CYjEDNstAdNdKA3UuoULlEbS6w==}
     engines: {node: '>=12.13'}
+
+  core-js@2.6.12:
+    resolution: {integrity: sha512-Kb2wC0fvsWfQrgk8HU5lW6U/Lcs8+9aaYcy4ZFc6DDlo4nZ7n70dEgE5rtR0oG6ufKDUnrwfWL1mXR5ljDatrQ==}
+    deprecated: core-js@<3.23.3 is no longer maintained and not recommended for usage due to the number of issues. Because of the V8 engine whims, feature detection in old core-js versions could cause a slowdown up to 100x even if nothing is polyfilled. Some versions have web compatibility issues. Please, upgrade your dependencies to the actual version of core-js.
 
   css-render@0.15.14:
     resolution: {integrity: sha512-9nF4PdUle+5ta4W5SyZdLCCmFd37uVimSjg1evcTqKJCyvCEEj12WKzOSBNak6r4im4J4iYXKH1OWpUV5LBYFg==}
@@ -1203,6 +1318,11 @@ packages:
     resolution: {integrity: sha512-Btj2BOOO83o3WyH59e8MgXsxEQVcarkUOpEYrubB0urwnN10yQ364rsiByU11nZlqWYZm05i/of7io4mzihBtQ==}
     engines: {node: '>=8'}
 
+  detect-port@2.1.0:
+    resolution: {integrity: sha512-epZuWb/6Q62L+nDHJc/hQAqf8pylsqgk3BpZXVBx1CDnr3nkrVNn73Uu1rXcFzkNcc+hkP3whuOg7JZYaQB65Q==}
+    engines: {node: '>= 16.0.0'}
+    hasBin: true
+
   dom7@3.0.0:
     resolution: {integrity: sha512-oNlcUdHsC4zb7Msx7JN3K0Nro1dzJ48knvBOnDPKJ2GV9wl1i5vydJZUSyOfrkKFDZEud/jBsTk92S/VGSAe/g==}
 
@@ -1238,6 +1358,9 @@ packages:
   es-errors@1.3.0:
     resolution: {integrity: sha512-Zf5H2Kxt2xjTvbJvP2ZWLEICxA6j+hAmMzIlypy4xcBg1vKVnx89Wy0GbS+kf5cwCVFFzdCFh2XSCFNULS6csw==}
     engines: {node: '>= 0.4'}
+
+  es-fullscreen@0.3.0:
+    resolution: {integrity: sha512-6YscjrBLLTYZvi9SMERz7HYy6ONlbYRVoAilMpeuTazXxzztaFV313u57fECCf4WwSjRGQCEFuYC2F/dsgd5Jg==}
 
   es-module-lexer@1.7.0:
     resolution: {integrity: sha512-jEQoCwk8hyb2AZziIOLhDqpm5+2ww5uIE6lkO/6jcOCusfk6LhMHpXXfBLXTZ7Ydyt0j4VoUQv6uGNYbdW+kBA==}
@@ -1404,6 +1527,9 @@ packages:
   highlight.js@11.11.1:
     resolution: {integrity: sha512-Xwwo44whKBVCYoliBQwaPvtd/2tYFkRQtXDWj1nackaV2JPXx3L0+Jvd8/qCJ2p+ML0/XVkJ2q+Mr+UVdpJK5w==}
     engines: {node: '>=12.0.0'}
+
+  hls.js@0.9.1:
+    resolution: {integrity: sha512-IklU+BgobPNIc6NMY+pyxElbwWKM7QmP2u0afB7KSK/1btAknTkDJmXasb4628EjgynjgDOVMmQ9sLg73S+lwQ==}
 
   hookable@5.5.3:
     resolution: {integrity: sha512-Yc+BQe8SvoXH1643Qez1zqLRmbA5rCL+sSmk6TVos0LWVfNIB7PGncdlId77WzLGSIB5KaWgTaNTs2lNVEI6VQ==}
@@ -1775,6 +1901,18 @@ packages:
     resolution: {integrity: sha512-DEvV2ZF2r2/63V+tK8hQvrR2ZGn10srHbXviTlcv7Kpzw8jWiNTqbVgjO3IY8RxrrOUF8VPMQQFysYYYv0YZxw==}
     engines: {node: '>=6'}
 
+  pro-composables@3.3.3:
+    resolution: {integrity: sha512-1e7Od/pTdJyhBZOeWAAVuZW7MlOLSX7BCIJRSYnJyIX11MDusyVY5bCcKTGgsxo1Huau76ezxmpIXh1zgEpDhg==}
+    peerDependencies:
+      vue: '>= 3.3.0'
+
+  pro-naive-ui@3.1.3:
+    resolution: {integrity: sha512-vyxisHBefzvyGUzOyZQl5h/3vBXP05g7tqWHz0vK+XFCRM+2GLndgyCI9SdeUy3Exih7687PkfgqQIeBoh1Dlw==}
+    engines: {node: '>=18.12.0'}
+    peerDependencies:
+      naive-ui: ^2.38.2
+      vue: '>= 3.3.0'
+
   proxy-from-env@1.1.0:
     resolution: {integrity: sha512-D+zkORCbA9f1tdWRK0RaCR3GPv50cMxcrz4X8k5LTSUD1Dkw47mKJEZQNunItRTkWwgtaUSo1RVFRIG9ZXiFYg==}
 
@@ -1794,6 +1932,9 @@ packages:
   readdirp@4.1.2:
     resolution: {integrity: sha512-GDhwkLfywWL2s6vEjyhri+eXmfH6j1L7JE27WhqLeYzoh/A3DBaYGEj2H/HFZCn/kMfim73FXxEJTw06WtxQwg==}
     engines: {node: '>= 14.18.0'}
+
+  regenerator-runtime@0.11.1:
+    resolution: {integrity: sha512-MguG95oij0fC3QV3URf4V2SDYGJhJnJGqvIIgdECeODCT98wSWDAJ94SSuVpYQUoTcGUIL6L4yNB7j1DFFHSBg==}
 
   require-from-string@2.0.2:
     resolution: {integrity: sha512-Xf0nWe6RseziFMu+Ap9biiUbmplq6S9/p+7w7YXP/JBHhrUDDUhwa+vANyubuqfZWTveU//DYVGsDG7RKL/vEw==}
@@ -1860,6 +2001,9 @@ packages:
     resolution: {integrity: sha512-W2lHLLw2qR2Vv0DcMmcxXqcfdBaIcoN+y/86SmHv8fn4DazEQSH6KN3TjZcWvwujW56OHiiirsbHWZb4vx/0fg==}
     engines: {node: '>=12.17.0'}
 
+  sortablejs@1.15.6:
+    resolution: {integrity: sha512-aNfiuwMEpfBM/CN6LY0ibyhxPfPbyFeBTYJKCvzkJ2GkUpazIt3H+QIPAMHwqQ7tMKaHz1Qj+rJJCqljnf4p3A==}
+
   source-map-js@1.2.1:
     resolution: {integrity: sha512-UXWMKhLOwVKb728IUtQPXxfYU+usdybtUrK/8uGE8CQMvrhOpwvzDBwj0QhSL7MQc7vIsISBG8VQ8+IDQxpfQA==}
     engines: {node: '>=0.10.0'}
@@ -1877,6 +2021,9 @@ packages:
 
   ssr-window@3.0.0:
     resolution: {integrity: sha512-q+8UfWDg9Itrg0yWK7oe5p/XRCJpJF9OBtXfOPgSJl+u3Xd5KI328RUEvUqSMVM9CiQUEf1QdBzJMkYGErj9QA==}
+
+  string.prototype.endswith@0.2.0:
+    resolution: {integrity: sha512-CLb+YN1AleXLWyh88P1R5s2ajz83wF6bWOyxfOXJ7P3ioK/lOnA39VIEcen24/ELWJvU6y8NG6vEmWSOJIVFfQ==}
 
   strip-literal@3.1.0:
     resolution: {integrity: sha512-8r3mkIM/2+PpjHoOtiAW8Rg3jJLHaV7xPwG+YRGrv6FP0wwk/toTpATxWYOW0BKdWwl82VT2tFYi5DlROa0Mxg==}
@@ -1935,6 +2082,24 @@ packages:
     resolution: {integrity: sha512-65P7iz6X5yEr1cwcgvQxbbIw7Uk3gOy5dIdtZ4rDveLqhrdJP+Li/Hx6tyK0NEb+2GCyneCMJiGqrADCSNk8sQ==}
     engines: {node: '>=8.0'}
 
+  toxic-decorators@0.3.8:
+    resolution: {integrity: sha512-YMf3RrQr8aTitGO3CgyCfFpsjreHBHHx45KBiPHJacb+5vZcCex3paBgSdgzW9DDVTMwZO6J+kiXwpeiyt/RZg==}
+
+  toxic-predicate-functions@0.1.5:
+    resolution: {integrity: sha512-CEXK9vd69LC3VDfqK3Ntb8sPYmfzDXI/4w7FE8uVbufOtGy3vt+h33fKUx21eI/c+F6O6NTcdoeWr91GJWXwNA==}
+
+  toxic-predicate-functions@0.2.5:
+    resolution: {integrity: sha512-+n1mK8dtW/vezk0ppziN/zSZUNhDGh2EsTajbL30rKTofpwRQrMkMdrWmJ4rzMTRDpFsqT+PXrJKlvV39TVOkw==}
+
+  toxic-utils@0.1.6:
+    resolution: {integrity: sha512-Jm6nvMUx7E6rb3Fyw0y4im8wrNI1bsaVpjKLCtisgpDgwyxOWZCTbhzJjAQdu2ccctNopKlPzh2UgMHxCJIlCw==}
+
+  toxic-utils@0.2.0:
+    resolution: {integrity: sha512-3AFj4RS6sSTolHcE2dKlihvghxeUKb58r3wltHJYRtz6oRhxgl39TGvqpxeSo2uvbYvK0r8qV9spC932uY+0wg==}
+
+  toxic-utils@0.3.1:
+    resolution: {integrity: sha512-CKUVFFh8Zp8cmIAUrqWy9aXU2Tk1d4THH8+c49AmCTAbSQPIb0RD0xmoxqj7/r8/hIocS/A8uwVWI/BUn0iCmw==}
+
   treemate@0.3.11:
     resolution: {integrity: sha512-M8RGFoKtZ8dF+iwJfAJTOH/SM4KluKOKRJpjCMhI8bG3qB74zrFoArKZ62ll0Fr3mqkMJiQOmWYkdYgDeITYQg==}
 
@@ -1948,12 +2113,20 @@ packages:
     resolution: {integrity: sha512-/Wpqy/fkHzp8VJ0kh52Lssett+5o1X6XaLLZIDFI4Biuk6GEgyGZPihq1zNR9wjj+PcgYCPheV5gxMXyKgtZsw==}
     deprecated: Use official tween.js package
 
+  type-fest@4.41.0:
+    resolution: {integrity: sha512-TeTSQ6H5YHvpqVwBRcnLDCBnDOHWYu7IvGbHT6N8AOymcr9PJGjc1GTtiWZTYg0NCgYwvnYWEkVChQAr9bjfwA==}
+    engines: {node: '>=16'}
+
   type@2.7.3:
     resolution: {integrity: sha512-8j+1QmAbPvLZow5Qpi6NCaN8FB60p/6x8/vfNqOk/hC+HuvFZhL4+WfekuhQLiqFZXOgQdrs3B+XxEmCc6b3FQ==}
 
   typescript@5.2.2:
     resolution: {integrity: sha512-mI4WrpHsbCIcwT9cF4FZvr80QUeKvsUsUvKDoR+X/7XHQH98xYD8YHZg7ANtz2GtZt/CBq2QJ0thkGJMHfqc1w==}
     engines: {node: '>=14.17'}
+    hasBin: true
+
+  ua-parser-js@0.7.41:
+    resolution: {integrity: sha512-O3oYyCMPYgNNHuO7Jjk3uacJWZF8loBgwrfd/5LE/HyZ3lUIOdniQ7DNXJcIgZbwioZxk0fLfI4EVnetdiX5jg==}
     hasBin: true
 
   ufo@1.6.1:
@@ -2005,10 +2178,17 @@ packages:
     peerDependencies:
       browserslist: '>= 4.21.0'
 
+  url-toolkit@2.2.5:
+    resolution: {integrity: sha512-mtN6xk+Nac+oyJ/PrI7tzfmomRVNFIWKUbG8jdYFt52hxbiReFAXIjYskvu64/dvuW71IcB7lV8l0HvZMac6Jg==}
+
   vdirs@0.1.8:
     resolution: {integrity: sha512-H9V1zGRLQZg9b+GdMk8MXDN2Lva0zx72MPahDKc30v+DtwKjfyOSXWRIX4t2mhDubM1H09gPhWeth/BJWPHGUw==}
     peerDependencies:
       vue: ^3.0.11
+
+  vite-bundle-analyzer@1.2.3:
+    resolution: {integrity: sha512-8nhwDGHWMKKgg6oegAOpDgTT7/yzTVzeYzLF4y8WBJoYu9gO7h29UpHiQnXD2rAvfQzDy5Wqe/Za5cgqhnxi5g==}
+    hasBin: true
 
   vite@5.4.20:
     resolution: {integrity: sha512-j3lYzGC3P+B5Yfy/pfKNgVEg4+UtcIJcVRt2cDjIOmhLourAqPqf8P7acgxeiSgUB7E3p2P8/3gNIgDLpwzs4g==}
@@ -2045,6 +2225,17 @@ packages:
     resolution: {integrity: sha512-iox0I3RZzxtKlcgYaStQYKEzWWGAduMmq+jS7OrNdQo1FgGfPMubGL3uGHOU9n97NIvfFDBGnpSvkWyb/NSn/Q==}
     peerDependencies:
       vue: ^3.0.0
+
+  vue-demi@0.14.10:
+    resolution: {integrity: sha512-nMZBOwuzabUO0nLgIcc6rycZEebF6eeUfaiQx9+WSk8e29IbLvPU9feI6tqW4kTo3hvoYAJkMh8n8D0fuISphg==}
+    engines: {node: '>=12'}
+    hasBin: true
+    peerDependencies:
+      '@vue/composition-api': ^1.0.0-rc.1
+      vue: ^3.0.0-0 || ^2.6.0
+    peerDependenciesMeta:
+      '@vue/composition-api':
+        optional: true
 
   vue-grid-layout@3.0.0-beta1:
     resolution: {integrity: sha512-MsW0yfYNtnAO/uDhfZvkP6effxSJxvhAFbIL37x6Rn3vW9xf0WHVefKaSbQMLpSq3mXnR6ut0pg2Cd5lqIIZzg==}
@@ -2246,6 +2437,10 @@ snapshots:
       '@babel/plugin-syntax-typescript': 7.27.1(@babel/core@7.28.4)
     transitivePeerDependencies:
       - supports-color
+
+  '@babel/runtime-corejs2@7.28.4':
+    dependencies:
+      core-js: 2.6.12
 
   '@babel/runtime@7.28.4': {}
 
@@ -2713,6 +2908,10 @@ snapshots:
     dependencies:
       undici-types: 7.14.0
 
+  '@types/sortablejs@1.15.8': {}
+
+  '@types/web-bluetooth@0.0.20': {}
+
   '@uppy/companion-client@2.2.2':
     dependencies:
       '@uppy/utils': 4.1.3
@@ -2741,6 +2940,12 @@ snapshots:
       '@uppy/core': 2.3.4
       '@uppy/utils': 4.1.3
       nanoid: 3.3.11
+
+  '@vicons/antd@0.13.0': {}
+
+  '@vicons/ionicons4@0.13.0': {}
+
+  '@vicons/material@0.13.0': {}
 
   '@vitejs/plugin-vue-jsx@4.2.0(vite@5.4.20(@types/node@24.7.2)(less@4.4.2)(lightningcss@1.30.1)(sass@1.93.2)(terser@5.44.0))(vue@3.5.22(typescript@5.2.2))':
     dependencies:
@@ -2860,6 +3065,25 @@ snapshots:
       vue: 3.5.22(typescript@5.2.2)
 
   '@vue/shared@3.5.22': {}
+
+  '@vueuse/core@11.3.0(vue@3.5.22(typescript@5.2.2))':
+    dependencies:
+      '@types/web-bluetooth': 0.0.20
+      '@vueuse/metadata': 11.3.0
+      '@vueuse/shared': 11.3.0(vue@3.5.22(typescript@5.2.2))
+      vue-demi: 0.14.10(vue@3.5.22(typescript@5.2.2))
+    transitivePeerDependencies:
+      - '@vue/composition-api'
+      - vue
+
+  '@vueuse/metadata@11.3.0': {}
+
+  '@vueuse/shared@11.3.0(vue@3.5.22(typescript@5.2.2))':
+    dependencies:
+      vue-demi: 0.14.10(vue@3.5.22(typescript@5.2.2))
+    transitivePeerDependencies:
+      - '@vue/composition-api'
+      - vue
 
   '@wangeditor/basic-modules@1.1.7(@wangeditor/core@1.1.19(@uppy/core@2.3.4)(@uppy/xhr-upload@2.1.3(@uppy/core@2.3.4))(dom7@3.0.0)(is-hotkey@0.2.0)(lodash.camelcase@4.3.0)(lodash.clonedeep@4.5.0)(lodash.debounce@4.0.8)(lodash.foreach@4.5.0)(lodash.isequal@4.5.0)(lodash.throttle@4.1.1)(lodash.toarray@4.4.0)(nanoid@3.3.11)(slate@0.72.8)(snabbdom@3.6.3))(dom7@3.0.0)(lodash.throttle@4.1.1)(nanoid@3.3.11)(slate@0.72.8)(snabbdom@3.6.3)':
     dependencies:
@@ -3055,6 +3279,8 @@ snapshots:
 
   acorn@8.15.0: {}
 
+  address@2.0.3: {}
+
   ajv-formats@2.1.1(ajv@8.17.1):
     optionalDependencies:
       ajv: 8.17.1
@@ -3100,6 +3326,11 @@ snapshots:
     transitivePeerDependencies:
       - debug
 
+  babel-runtime@6.26.0:
+    dependencies:
+      core-js: 2.6.12
+      regenerator-runtime: 0.11.1
+
   baseline-browser-mapping@2.8.16: {}
 
   batch-processor@1.0.0: {}
@@ -3128,6 +3359,118 @@ snapshots:
       function-bind: 1.1.2
 
   caniuse-lite@1.0.30001750: {}
+
+  chimee-helper-dom@0.1.8:
+    dependencies:
+      babel-runtime: 6.26.0
+      chimee-helper-events: 0.1.0
+      chimee-helper-utils: 0.2.1
+      toxic-predicate-functions: 0.1.5
+
+  chimee-helper-events@0.1.0:
+    dependencies:
+      babel-runtime: 6.26.0
+      toxic-predicate-functions: 0.1.5
+
+  chimee-helper-log@0.1.3:
+    dependencies:
+      babel-runtime: 6.26.0
+      toxic-predicate-functions: 0.1.5
+
+  chimee-helper-utils@0.2.1:
+    dependencies:
+      babel-runtime: 6.26.0
+      toxic-predicate-functions: 0.1.5
+
+  chimee-helper@0.2.11:
+    dependencies:
+      babel-runtime: 6.26.0
+      chimee-helper-dom: 0.1.8
+      chimee-helper-events: 0.1.0
+      chimee-helper-log: 0.1.3
+      chimee-helper-utils: 0.2.1
+      toxic-predicate-functions: 0.1.5
+      toxic-utils: 0.2.0
+      ua-parser-js: 0.7.41
+
+  chimee-helper@https://codeload.github.com/Chimeejs/chimee-helper/tar.gz/73856ff8754e82c315a796e1b92eccc76780c352:
+    dependencies:
+      babel-runtime: 6.26.0
+      chimee-helper-dom: 0.1.8
+      chimee-helper-events: 0.1.0
+      chimee-helper-log: 0.1.3
+      chimee-helper-utils: 0.2.1
+      toxic-predicate-functions: 0.2.5
+      toxic-utils: 0.3.1
+      ua-parser-js: 0.7.41
+
+  chimee-kernel-flv@1.4.11:
+    dependencies:
+      babel-runtime: 6.26.0
+
+  chimee-kernel-hls@1.3.2:
+    dependencies:
+      babel-runtime: 6.26.0
+      chimee-helper: 0.2.11
+      hls.js: 0.9.1
+      toxic-decorators: 0.3.8
+
+  chimee-player@1.4.9:
+    dependencies:
+      chimee: 0.11.0
+      chimee-helper: 0.2.11
+      chimee-kernel-flv: 1.4.11
+      chimee-kernel-hls: 1.3.2
+      chimee-plugin-center-state: 0.0.14
+      chimee-plugin-contextmenu: 0.1.2
+      chimee-plugin-controlbar: 0.5.0
+      chimee-plugin-log: 0.0.4
+      chimee-plugin-popup: 0.0.8
+
+  chimee-plugin-center-state@0.0.14:
+    dependencies:
+      chimee-helper: 0.2.11
+      chimee-plugin-popup: 0.0.8
+
+  chimee-plugin-contextmenu@0.1.2:
+    dependencies:
+      babel-runtime: 6.26.0
+      chimee-helper: 0.2.11
+      chimee-plugin-popup: 0.0.5
+
+  chimee-plugin-controlbar@0.5.0:
+    dependencies:
+      chimee-helper: https://codeload.github.com/Chimeejs/chimee-helper/tar.gz/73856ff8754e82c315a796e1b92eccc76780c352
+
+  chimee-plugin-log@0.0.4:
+    dependencies:
+      babel-runtime: 6.26.0
+      chimee-helper: 0.2.11
+      chimee-plugin-popup: 0.0.5
+
+  chimee-plugin-popup@0.0.5:
+    dependencies:
+      babel-runtime: 6.26.0
+      chimee-helper: 0.2.11
+
+  chimee-plugin-popup@0.0.8:
+    dependencies:
+      babel-runtime: 6.26.0
+      chimee-helper: 0.2.11
+
+  chimee@0.11.0:
+    dependencies:
+      babel-runtime: 6.26.0
+      chimee-helper: 0.2.11
+      es-fullscreen: 0.3.0
+      toxic-decorators: 0.3.8
+
+  chimee@0.12.0:
+    dependencies:
+      babel-runtime: 6.26.0
+      chimee-helper: 0.2.11
+      es-fullscreen: 0.3.0
+      toxic-decorators: 0.3.8
 
   chokidar@3.6.0:
     dependencies:
@@ -3171,6 +3514,8 @@ snapshots:
     dependencies:
       is-what: 4.1.16
 
+  core-js@2.6.12: {}
+
   css-render@0.15.14:
     dependencies:
       '@emotion/hash': 0.8.0
@@ -3203,6 +3548,10 @@ snapshots:
     optional: true
 
   detect-libc@2.1.2: {}
+
+  detect-port@2.1.0:
+    dependencies:
+      address: 2.0.3
 
   dom7@3.0.0:
     dependencies:
@@ -3240,6 +3589,12 @@ snapshots:
   es-define-property@1.0.1: {}
 
   es-errors@1.3.0: {}
+
+  es-fullscreen@0.3.0:
+    dependencies:
+      babel-runtime: 6.26.0
+      toxic-decorators: 0.3.8
+      toxic-predicate-functions: 0.1.5
 
   es-module-lexer@1.7.0: {}
 
@@ -3415,6 +3770,11 @@ snapshots:
       function-bind: 1.1.2
 
   highlight.js@11.11.1: {}
+
+  hls.js@0.9.1:
+    dependencies:
+      string.prototype.endswith: 0.2.0
+      url-toolkit: 2.2.5
 
   hookable@5.5.3: {}
 
@@ -3743,6 +4103,36 @@ snapshots:
 
   prismjs@1.30.0: {}
 
+  pro-composables@3.3.3(vue@3.5.22(typescript@5.2.2)):
+    dependencies:
+      '@types/lodash-es': 4.17.12
+      '@vueuse/core': 11.3.0(vue@3.5.22(typescript@5.2.2))
+      lodash-es: 4.17.21
+      type-fest: 4.41.0
+      vue: 3.5.22(typescript@5.2.2)
+    transitivePeerDependencies:
+      - '@vue/composition-api'
+
+  pro-naive-ui@3.1.3(naive-ui@2.43.1(vue@3.5.22(typescript@5.2.2)))(vue@3.5.22(typescript@5.2.2)):
+    dependencies:
+      '@css-render/plugin-bem': 0.15.14(css-render@0.15.14)
+      '@css-render/vue3-ssr': 0.15.14(vue@3.5.22(typescript@5.2.2))
+      '@types/lodash-es': 4.17.12
+      '@types/sortablejs': 1.15.8
+      '@vicons/antd': 0.13.0
+      '@vueuse/core': 11.3.0(vue@3.5.22(typescript@5.2.2))
+      css-render: 0.15.14
+      date-fns: 3.6.0
+      lodash-es: 4.17.21
+      naive-ui: 2.43.1(vue@3.5.22(typescript@5.2.2))
+      pro-composables: 3.3.3(vue@3.5.22(typescript@5.2.2))
+      sortablejs: 1.15.6
+      type-fest: 4.41.0
+      vooks: 0.2.12(vue@3.5.22(typescript@5.2.2))
+      vue: 3.5.22(typescript@5.2.2)
+    transitivePeerDependencies:
+      - '@vue/composition-api'
+
   proxy-from-env@1.1.0: {}
 
   prr@1.0.1:
@@ -3759,6 +4149,8 @@ snapshots:
       picomatch: 2.3.1
 
   readdirp@4.1.2: {}
+
+  regenerator-runtime@0.11.1: {}
 
   require-from-string@2.0.2: {}
 
@@ -3847,6 +4239,8 @@ snapshots:
 
   snabbdom@3.6.3: {}
 
+  sortablejs@1.15.6: {}
+
   source-map-js@1.2.1: {}
 
   source-map-support@0.5.21:
@@ -3859,6 +4253,8 @@ snapshots:
   speakingurl@14.0.1: {}
 
   ssr-window@3.0.0: {}
+
+  string.prototype.endswith@0.2.0: {}
 
   strip-literal@3.1.0:
     dependencies:
@@ -3913,6 +4309,36 @@ snapshots:
     dependencies:
       is-number: 7.0.0
 
+  toxic-decorators@0.3.8:
+    dependencies:
+      babel-runtime: 6.26.0
+      toxic-predicate-functions: 0.1.5
+      toxic-utils: 0.1.6
+
+  toxic-predicate-functions@0.1.5:
+    dependencies:
+      babel-runtime: 6.26.0
+
+  toxic-predicate-functions@0.2.5:
+    dependencies:
+      '@babel/runtime': 7.28.4
+      lodash: 4.17.21
+
+  toxic-utils@0.1.6:
+    dependencies:
+      babel-runtime: 6.26.0
+      toxic-predicate-functions: 0.1.5
+
+  toxic-utils@0.2.0:
+    dependencies:
+      babel-runtime: 6.26.0
+      toxic-predicate-functions: 0.1.5
+
+  toxic-utils@0.3.1:
+    dependencies:
+      '@babel/runtime-corejs2': 7.28.4
+      lodash: 4.17.21
+
   treemate@0.3.11: {}
 
   tslib@2.3.0: {}
@@ -3921,9 +4347,13 @@ snapshots:
 
   tween@0.9.0: {}
 
+  type-fest@4.41.0: {}
+
   type@2.7.3: {}
 
   typescript@5.2.2: {}
+
+  ua-parser-js@0.7.41: {}
 
   ufo@1.6.1: {}
 
@@ -3946,7 +4376,7 @@ snapshots:
       unplugin: 2.3.10
       unplugin-utils: 0.3.1
 
-  unplugin-auto-import@20.2.0:
+  unplugin-auto-import@20.2.0(@vueuse/core@11.3.0(vue@3.5.22(typescript@5.2.2))):
     dependencies:
       local-pkg: 1.1.2
       magic-string: 0.30.19
@@ -3954,6 +4384,8 @@ snapshots:
       unimport: 5.5.0
       unplugin: 2.3.10
       unplugin-utils: 0.3.1
+    optionalDependencies:
+      '@vueuse/core': 11.3.0(vue@3.5.22(typescript@5.2.2))
 
   unplugin-utils@0.3.1:
     dependencies:
@@ -3989,10 +4421,14 @@ snapshots:
       escalade: 3.2.0
       picocolors: 1.1.1
 
+  url-toolkit@2.2.5: {}
+
   vdirs@0.1.8(vue@3.5.22(typescript@5.2.2)):
     dependencies:
       evtd: 0.2.4
       vue: 3.5.22(typescript@5.2.2)
+
+  vite-bundle-analyzer@1.2.3: {}
 
   vite@5.4.20(@types/node@24.7.2)(less@4.4.2)(lightningcss@1.30.1)(sass@1.93.2)(terser@5.44.0):
     dependencies:
@@ -4010,6 +4446,10 @@ snapshots:
   vooks@0.2.12(vue@3.5.22(typescript@5.2.2)):
     dependencies:
       evtd: 0.2.4
+      vue: 3.5.22(typescript@5.2.2)
+
+  vue-demi@0.14.10(vue@3.5.22(typescript@5.2.2)):
+    dependencies:
       vue: 3.5.22(typescript@5.2.2)
 
   vue-grid-layout@3.0.0-beta1(@interactjs/core@1.10.27(@interactjs/utils@1.10.27))(@interactjs/utils@1.10.27)(typescript@5.2.2):

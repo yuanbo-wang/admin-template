@@ -4,11 +4,13 @@
     :locale="zhCN"
     :date-locale="dateZhCN"
   >
-    <n-dialog-provider>
-      <n-message-provider>
-        <router-view />
-      </n-message-provider>
-    </n-dialog-provider>
+    <pro-config-provider :locale="proZhCN">
+      <n-dialog-provider>
+        <n-message-provider>
+          <router-view />
+        </n-message-provider>
+      </n-dialog-provider>
+    </pro-config-provider>
   </n-config-provider>
 </template>
 
@@ -21,6 +23,7 @@ import {
   NMessageProvider
 } from "naive-ui";
 import { commonStyle } from "@utils/commonStyle";
+import { ProConfigProvider, zhCN as proZhCN } from "pro-naive-ui";
 import { useAutofit } from "@hooks/useAutofit";
 
 // 使用 autofit hook

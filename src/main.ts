@@ -1,7 +1,8 @@
 import { createApp } from "vue";
-import naive from "naive-ui";
+// import naive from "naive-ui";
 import { createPinia } from "pinia";
 import router from "@router/index";
+import proNaive from 'pro-naive-ui'
 import App from "./App.vue";
 import SchemaComponents from "oceanx-components";
 import "oceanx-components/oceanx-components/style.css";
@@ -15,4 +16,4 @@ const app = createApp(App);
 
 setupApp(app);
 
-app.use(naive).use(router).use(SchemaComponents).use(pinia).mount("#app");
+app.use(proNaive).use(router).use(SchemaComponents).use(pinia).mount("#app");
